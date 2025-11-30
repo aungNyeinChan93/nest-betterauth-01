@@ -1,5 +1,3 @@
 /* eslint-disable prettier/prettier */
 
-
-
-export * from '../../users/users.schema'
+export * from '../../auth/auth-schema'
